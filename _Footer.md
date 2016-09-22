@@ -1,1 +1,1 @@
-Linux distro "MX" - remastering never was easier !
+"MX distro" - remastering a live-Linux never was easier !
